@@ -1,4 +1,4 @@
-[![progress-banner](https://backend.codecrafters.io/progress/bittorrent/9cfb3db8-ae32-46b0-bde5-26c920f71488)](https://app.codecrafters.io/users/codecrafters-bot?r=2qF)
+[![progress-banner](https://backend.codecrafters.io/progress/bittorrent/9cfb3db8-ae32-46b0-bde5-26c920f71488)](https://app.codecrafters.io/users/vedant-kokate?r=2qF)
 
 # BitTorrent client in Python
 
