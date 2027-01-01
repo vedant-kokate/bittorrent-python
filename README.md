@@ -1,5 +1,3 @@
-[![progress-banner](https://backend.codecrafters.io/progress/bittorrent/9cfb3db8-ae32-46b0-bde5-26c920f71488)](https://app.codecrafters.io/users/vedant-kokate?r=2qF)
-
 # BitTorrent client in Python
 
 A BitTorrent client in one file ([`app/main.py`](app/main.py)), about 400 lines, with no torrent library. It reads `.torrent` files and magnet links, asks an HTTP tracker for peers, and talks the peer wire protocol directly over a socket. It checks every piece against its SHA-1 before writing anything to disk.
@@ -66,3 +64,5 @@ Requires [uv](https://docs.astral.sh/uv/) and Python 3.14 or newer (see `pyproje
 ```
 
 `sample.torrent` points at the CodeCrafters test tracker. Use it to try `peers` and `download`.
+
+[![progress-banner](https://backend.codecrafters.io/progress/bittorrent/9cfb3db8-ae32-46b0-bde5-26c920f71488)](https://app.codecrafters.io/users/vedant-kokate?r=2qF)
